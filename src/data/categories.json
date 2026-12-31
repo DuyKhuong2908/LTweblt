@@ -1,0 +1,17 @@
+[
+    {
+        "id": "cat-1", "name": "CNTT", "slug" : "cntt"
+    },
+    {
+        "id": "cat-2", "name": "Điện tử", "slug" : "dien-tu"
+    },
+    {
+        "id": "cat-3", "name": "Cơ khí", "slug" : "co-khi"
+    },
+    {
+        "id": "cat-4", "name": "Điện lạnh", "slug" : "dien-lanh"
+    },
+    {
+        "id": "cat-5", "name": "Xây dựng", "slug" : "xay-dung"
+    }
+]

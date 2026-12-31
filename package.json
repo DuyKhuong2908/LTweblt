@@ -1,0 +1,34 @@
+{
+  "name": "ltweblt",
+  "version": "1.0.0",
+  "description": "New",
+  "main": "server.js",
+  "scripts": {
+
+    "step1": "node src/01-hello-module.js",
+    "step2": "node src/02-blocking-vs-nonblocking.js",
+    "step3": "node src/dataFileService.js",
+    "step4": "node src/04-http-server.js",
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DuyKhuong2908/LTweblt.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DuyKhuong2908/LTweblt/issues"
+  },
+  "homepage": "https://github.com/DuyKhuong2908/LTweblt#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.15"
+  }
+}

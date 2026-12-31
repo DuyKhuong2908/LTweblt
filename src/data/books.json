@@ -1,0 +1,47 @@
+[
+{
+    "id": "book-1",
+    "title": "Lập trình C cơ bản",
+    "author": "Nguyễn Văn A",
+    "price": 100000,
+    "stock": 10,
+    "categorySlug": "cat-1",
+    "description": "Cuốn sách này cung cấp kiến thức cơ bản về lập trình C, bao gồm các khái niệm cơ bản, cấu trúc dữ liệu và thuật toán."
+},
+{
+    "id": "book-2",
+    "title": "Điện tử cơ bản",
+    "author": "Trần Thị B",
+    "price": 120000,
+    "stock": 5,
+    "categorySlug": "cat-2",
+    "description": "Cuốn sách này giới thiệu các khái niệm cơ bản về điện tử, bao gồm mạch điện, linh kiện điện tử và các ứng dụng thực tế."
+},
+{
+    "id": "book-3",
+    "title": "Cơ khí ứng dụng",
+    "author": "Lê Văn C",
+    "price": 150000,
+    "stock": 8,
+    "categorySlug": "cat-3",
+    "description": "Cuốn sách này cung cấp kiến thức về cơ khí ứng dụng, bao gồm thiết kế máy móc, vật liệu và quy trình sản xuất."
+},
+{
+    "id": "book-4",
+    "title": "Điện lạnh và điều hòa không khí",
+    "author": "Phạm Thị D",
+    "price": 130000,
+    "stock": 12,
+    "categorySlug": "cat-4",
+    "description": "Cuốn sách này giới thiệu các nguyên lý cơ bản về điện lạnh và điều hòa không khí, bao gồm thiết kế hệ thống và bảo trì."
+},
+{
+    "id": "book-5",
+    "title": "Xây dựng dân dụng",
+    "author": "Nguyễn Văn E",
+    "price": 200000,
+    "stock": 7,
+    "categorySlug": "cat-5",
+    "description": "Cuốn sách này cung cấp kiến thức về xây dựng dân dụng, bao gồm thiết kế công trình, vật liệu xây dựng và quản lý dự án."
+}
+]

@@ -1,0 +1,9 @@
+
+# Thư viện Node.js
+node_modules/
+
+# File môi trường chứa thông tin riêng
+.env
+
+# File log
+*.log
